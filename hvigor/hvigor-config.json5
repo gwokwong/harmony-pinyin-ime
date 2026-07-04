@@ -1,0 +1,14 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "please describe the basic information.",
+  "dependencies": {
+  },
+  "execution": {},
+  "logging": {
+    "level": "INFO"
+  },
+  "debugging": {
+    "stacktraces": []
+  },
+  "node-options": ""
+}

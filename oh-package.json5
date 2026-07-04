@@ -1,0 +1,12 @@
+{
+  "name": "harmony-pinyin-ime",
+  "version": "1.0.0",
+  "description": "鸿蒙拼音输入法 - 支持中文26键/9键，使用白霜词库",
+  "main": "",
+  "author": "",
+  "license": "GPL-3.0",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}

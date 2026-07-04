@@ -1,0 +1,37 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "inputMethod",
+    "description": "$string:module_desc",
+    "mainElement": "InputMethodService",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "metadata": [
+      {
+        "name": "ohos.input_method.entity",
+        "value": "inputMethodService"
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "InputMethodService",
+        "srcEntry": "./ets/inputmethod/InputMethodService.ets",
+        "description": "$string:InputMethodService_desc",
+        "label": "$string:InputMethodService_label",
+        "type": "inputMethod",
+        "exported": true,
+        "metadata": [
+          {
+            "name": "ohos.input_method.entity",
+            "value": "inputMethodService"
+          }
+        ]
+      }
+    ]
+  }
+}

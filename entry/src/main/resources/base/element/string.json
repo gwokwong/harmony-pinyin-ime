@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "鸿蒙拼音输入法 - 基于白霜词库"
+    },
+    {
+      "name": "InputMethodService_desc",
+      "value": "拼音输入法服务"
+    },
+    {
+      "name": "InputMethodService_label",
+      "value": "白霜拼音输入法"
+    },
+    {
+      "name": "permission_connect_ime_reason",
+      "value": "用于连接输入法服务，提供文字输入功能"
+    },
+    {
+      "name": "app_name",
+      "value": "白霜拼音"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "keyboard_bg",
+      "value": "#E8E8E8"
+    },
+    {
+      "name": "key_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "key_bg_special",
+      "value": "#BABABA"
+    },
+    {
+      "name": "key_bg_active",
+      "value": "#4A90D9"
+    },
+    {
+      "name": "key_text",
+      "value": "#000000"
+    },
+    {
+      "name": "candidate_text",
+      "value": "#333333"
+    },
+    {
+      "name": "candidate_highlight",
+      "value": "#4A90D9"
+    },
+    {
+      "name": "divider",
+      "value": "#D0D0D0"
+    }
+  ]
+}
